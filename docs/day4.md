@@ -476,6 +476,27 @@ vercel --prod
   Follow up if symptoms persist beyond another week.
   ```
 
+  ```
+  Patient presents with abdominal pain for 3 days. No vomiting or fever reported. 
+  Abdomen soft on examination with mild tenderness. Blood pressure 118/76. 
+  Likely gastritis. Prescribed antacids and advised dietary modification. 
+  Follow up if symptoms persist or worsen.
+  ```
+
+  ```
+  Patient presents with recurrent headache for 5 days. No history of trauma or visual changes. 
+  Neurological examination normal. Blood pressure 122/80. 
+  Likely tension headache. Prescribed analgesics and advised rest. 
+  Follow up if symptoms persist or increase in severity.
+  ```
+
+  ```
+  Patient presents with fever, chills, and body aches for 2 days. 
+  Temperature elevated at 38.5°C. Blood test confirms malaria infection. Blood pressure 110/70. 
+  Diagnosed with uncomplicated malaria. Prescribed antimalarial medication and fluids. 
+  Follow up after completion of treatment or if symptoms worsen.
+  ```
+
 You'll receive:
 1. A professional summary for medical records
 2. Clear next steps for the doctor
