@@ -127,6 +127,14 @@ All scripts live in `bin/`, load config from `.env`, and use `--profile aiengine
 ./bin/apprunner-pause-resume.sh status
 ```
 
+### Budget Alerts
+
+```bash
+./bin/create-budget-alerts.sh
+```
+
+Creates three monthly cost budgets ($1, $5, $10) with email notifications at 85% actual, 100% actual, and 100% forecasted spend. Set `BUDGET_ALERT_EMAIL` in `.env` or the script will prompt for it. If you hit $10, pause the service immediately.
+
 ### Tear down
 
 ```bash
