@@ -5,7 +5,10 @@ import '../styles/globals.css';
 
 export default function MyApp({ Component, pageProps }: AppProps) {
   return (
-    <ClerkProvider {...pageProps}>
+    <ClerkProvider
+      {...pageProps}
+      appearance={{ cssLayerName: 'clerk' }}
+    >
       <Component {...pageProps} />
     </ClerkProvider>
   );

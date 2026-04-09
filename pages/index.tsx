@@ -1,7 +1,7 @@
 "use client"
 
 import Link from 'next/link';
-import { SignInButton, SignedIn, SignedOut, UserButton } from '@clerk/nextjs';
+import { SignInButton, Show, UserButton } from '@clerk/nextjs';
 
 export default function Home() {
   return (
@@ -13,14 +13,14 @@ export default function Home() {
             MediNotes Pro
           </h1>
           <div>
-            <SignedOut>
+            <Show when="signed-out">
               <SignInButton mode="modal">
                 <button className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition-colors">
                   Sign In
                 </button>
               </SignInButton>
-            </SignedOut>
-            <SignedIn>
+            </Show>
+            <Show when="signed-in">
               <div className="flex items-center gap-4">
                 <Link
                   href="/product"
@@ -30,7 +30,7 @@ export default function Home() {
                 </Link>
                 <UserButton showName={true} />
               </div>
-            </SignedIn>
+            </Show>
           </div>
         </nav>
 
@@ -79,20 +79,20 @@ export default function Home() {
             </div>
           </div>
 
-          <SignedOut>
+          <Show when="signed-out">
             <SignInButton mode="modal">
               <button className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold py-4 px-8 rounded-xl text-lg transition-all transform hover:scale-105">
                 Start Free Trial
               </button>
             </SignInButton>
-          </SignedOut>
-          <SignedIn>
+          </Show>
+          <Show when="signed-in">
             <Link href="/product">
               <button className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold py-4 px-8 rounded-xl text-lg transition-all transform hover:scale-105">
                 Open Consultation Assistant
               </button>
             </Link>
-          </SignedIn>
+          </Show>
         </div>
 
         {/* Trust Indicators */}

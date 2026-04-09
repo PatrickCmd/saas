@@ -496,7 +496,7 @@ This will take 2-3 minutes the first time.
 
 **Mac/Linux**:
 ```bash
-docker run -p 8000:8000 \
+docker run --rm -p 8000:8000 \
   -e CLERK_SECRET_KEY="$CLERK_SECRET_KEY" \
   -e CLERK_JWKS_URL="$CLERK_JWKS_URL" \
   -e OPENAI_API_KEY="$OPENAI_API_KEY" \
